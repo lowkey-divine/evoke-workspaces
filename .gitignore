@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.*
+*.key
+*.pem
+credentials.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if any tooling added later)
+node_modules/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Work logs are committed (they belong to contributors)
+# But personal notes prefixed with _ are ignored
+**/work-log/_*
